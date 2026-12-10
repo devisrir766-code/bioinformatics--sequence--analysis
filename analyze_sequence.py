@@ -1,4 +1,4 @@
-fasta_file = "sample_sequences.fasta"
+fasta_file = "test_sequences.fasta"
 
 sequences = {}
 
