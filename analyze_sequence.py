@@ -34,4 +34,4 @@ for name, sequence in sequences.items():
     print("T:", t_count)
     print("G:", g_count)
     print("C:", c_count)
-```
+
