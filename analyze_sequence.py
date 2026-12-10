@@ -10,11 +10,20 @@ with open(fasta_file, "r") as file:
         if line.startswith(">"):
             sequence_name = line[1:]
             sequences[sequence_name] = ""
+
         else:
             sequences[sequence_name] += line
 
-print("DNA Sequence Lengths:")
+print("DNA Sequence Analysis:")
 
 for name, sequence in sequences.items():
     length = len(sequence)
-    print(name, ":", length)
+
+    g_count = sequence.count("G")
+    c_count = sequence.count("C")
+
+    gc_content = ((g_count + c_count) / length) * 100
+
+    print("\nSequence:", name)
+    print("Length:", length)
+    print("GC Content:", round(gc_content, 2), "%")
