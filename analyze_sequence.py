@@ -24,6 +24,7 @@ for name, sequence in sequences.items():
     c_count = sequence.count("C")
     a_count = sequence.count("A")
     t_count = sequence.count("T")
+    n_count = sequence.count("N")
 
     gc_content = ((g_count + c_count) / length) * 100
 
@@ -34,4 +35,5 @@ for name, sequence in sequences.items():
     print("T:", t_count)
     print("G:", g_count)
     print("C:", c_count)
+    print("N:", n_count)
 
