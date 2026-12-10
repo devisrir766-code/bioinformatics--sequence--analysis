@@ -23,6 +23,13 @@ for name, sequence in sequences.items():
     c_count = sequence.count("C")
 
     gc_content = ((g_count + c_count) / length) * 100
+    a_count = sequence.count("A")
+t_count = sequence.count("T")
+
+print("A:", a_count)
+print("T:", t_count)
+print("G:", g_count)
+print("C:", c_count)
 
     print("\nSequence:", name)
     print("Length:", length)
