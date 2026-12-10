@@ -1,4 +1,4 @@
-fasta_file = "test_sequences.fasta"
+fasta_file = "Human_mitochondrial.fasta"
 
 sequences = {}
 
