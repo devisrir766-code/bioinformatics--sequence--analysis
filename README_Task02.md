@@ -1,47 +1,39 @@
-Task 02: Database Search and Annotation
+# Task 02: Database Search and Annotation
 
-Objective
+## Objective
+To identify and annotate similar human mitochondrial DNA sequences using the NCBI BLASTn tool.
 
-To identify and annotate similar human mitochondrial DNA sequences using NCBI BLASTn.
+## Query Sequence
+- **Accession Number:** NC_012920.1
+- **Organism:** Homo sapiens
+- **Sequence Length:** 16,569 bp
+- **Molecule Type:** DNA
 
-Query Sequence
+## BLAST Search Parameters
+- **Tool:** NCBI BLASTn
+- **Database:** Nucleotide collection (nt)
+- **Program:** Megablast
+- **Organism Filter:** Homo sapiens
+- **Query Sequence:** Human mitochondrial DNA
 
-Accession Number: NC_012920.1
+## Results
+The query sequence was searched against the NCBI nucleotide database.
 
-Organism: Homo sapiens
+The BLAST results showed highly similar human mitochondrial DNA sequences.
 
-Sequence Length: 16,569 bp
+- **Query Coverage:** 100%
+- **Percentage Identity:** 99.99%–100%
+- **E-value:** 0.0
 
-BLAST Search Parameters
+The top five matching sequences were recorded and organized into an annotation table.
 
-Tool: NCBI BLASTn
+## Files Included
+1. `BLAST_Annotation.xlsx` – Annotation table containing the top five BLAST matches.
+2. `BLAST_Hit_Table.csv` – Downloaded BLAST hit table.
+3. `Human_mitochondrial.fasta` – Query FASTA sequence used for the search.
 
-Database: Nucleotide collection (nt)
+## Conclusion
+The BLASTn search successfully identified highly similar human mitochondrial DNA sequences in the NCBI nucleotide database. The results were recorded and analyzed using an annotation table.
 
-Program: Megablast
-
-Organism Filter: Homo sapiens
-
-Results
-
-The BLAST search identified highly similar human mitochondrial sequences.
-
-Query Coverage: 100%
-
-Percentage Identity: 99.99%–100%
-
-E-value: 0.0
-
-An annotation table was prepared containing the top five matches.
-
-Files
-
-BLAST_Annotation.xlsx
-
-BLAST_Hit_Table.csv
-
-Human_Mitochondrial.fasta
-
-Conclusion
-
-The BLASTn search successfully identified similar human mitochondrial DNA sequences from the NCBI nucleotide database.
+## Tool Used
+NCBI BLASTn – https://blast.ncbi.nlm.nih.gov/Blast.cgi
