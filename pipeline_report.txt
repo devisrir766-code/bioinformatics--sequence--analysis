@@ -1,0 +1,5 @@
+BIOINFORMATICS ANALYSIS PIPELINE
+--------------------------------
+Sequences analysed: 1
+BLAST records processed: 99
+Pipeline completed successfully.
