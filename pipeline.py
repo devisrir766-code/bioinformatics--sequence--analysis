@@ -1,18 +1,18 @@
 import csv
 from pathlib import Path
 
-# PARAMETERS
+
 FASTA_FILE = "Human_mitochondrial.fasta"
 BLAST_FILE = "BLAST_Hit_Table.csv"
 OUTPUT_DIR = Path("pipeline_output")
 
 
-# STEP 1: Create output folder
+
 OUTPUT_DIR.mkdir(exist_ok=True)
 print("Step 1: Output folder created")
 
 
-# STEP 2: Read FASTA file
+
 sequences = {}
 
 with open(FASTA_FILE, "r") as file:
@@ -33,7 +33,7 @@ with open(FASTA_FILE, "r") as file:
 print("Step 2: FASTA file loaded")
 
 
-# STEP 3: Calculate sequence statistics
+
 stats_file = OUTPUT_DIR / "sequence_statistics.csv"
 
 with open(stats_file, "w", newline="") as file:
@@ -66,7 +66,7 @@ with open(stats_file, "w", newline="") as file:
 print("Step 3: Sequence statistics saved")
 
 
-# STEP 4: Process BLAST results
+
 blast_output = OUTPUT_DIR / "blast_results_copy.csv"
 
 with open(BLAST_FILE, "r", newline="") as source:
@@ -83,7 +83,7 @@ if headers:
 print("Step 4: BLAST results processed")
 
 
-# STEP 5: Generate pipeline report
+
 report_file = OUTPUT_DIR / "pipeline_report.txt"
 
 with open(report_file, "w") as report:
