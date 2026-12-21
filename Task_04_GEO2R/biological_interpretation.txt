@@ -1,0 +1,11 @@
+## Biological Interpretation
+
+The GEO2R analysis of dataset GSE25724 compared gene expression profiles between Type 2 diabetic and non-diabetic human pancreatic islets.
+
+A total of 22,283 probes were analysed. Among them, 5,947 probes showed statistically significant differences in gene expression using an adjusted p-value threshold of less than 0.05.
+
+The analysis identified several genes with positive and negative log fold-change values. Some notable genes included SYBU, FUT6, SERBP1, MFN1, IAPP, UQCRC2, and PRDX4.
+
+IAPP encodes islet amyloid polypeptide, which is associated with pancreatic islet biology. MFN1 is involved in mitochondrial function, while PRDX4 is associated with cellular antioxidant activity.
+
+These findings suggest differences in gene-expression patterns between diabetic and non-diabetic pancreatic islets.

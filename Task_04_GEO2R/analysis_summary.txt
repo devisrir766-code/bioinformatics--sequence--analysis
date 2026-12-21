@@ -1,0 +1,6 @@
+GEO2R Differential Expression Analysis
+--------------------------------------
+Total probes: 22283
+Significant probes: 5947
+Positive logFC: 2453
+Negative logFC: 3494

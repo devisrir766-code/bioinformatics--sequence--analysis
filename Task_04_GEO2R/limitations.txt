@@ -1,0 +1,13 @@
+## Limitations of the Study
+
+1. **Small Sample Size:** The dataset contains only 13 samples (7 non-diabetic and 6 Type 2 diabetic), which may limit the statistical power and generalizability of the findings.
+
+2. **Microarray Data:** The analysis uses microarray technology, which may have limitations in probe coverage and gene annotation.
+
+3. **Possible Confounding Factors:** Factors such as age, sex, BMI, medication, and donor characteristics may influence gene expression.
+
+4. **Association, Not Causation:** The observed differences in gene expression do not establish that these changes directly cause Type 2 diabetes.
+
+5. **Need for Validation:** The significant findings require further validation using independent datasets or experimental methods such as qPCR.
+
+6. **Probe-Level Results:** Multiple probes may correspond to the same gene. Therefore, significant probe counts should not be interpreted as the number of unique significant genes.
